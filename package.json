@@ -1,0 +1,12 @@
+{
+  "name": "mi-portafolio",
+  "version": "1.0.0",
+  "description": "Portafolio de Diego Terrazas - Ingeniero en Desarrollo de Software",
+  "scripts": {
+    "build": "tailwindcss -i ./input.css -o ./dist/output.css --minify",
+    "dev": "tailwindcss -i ./input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

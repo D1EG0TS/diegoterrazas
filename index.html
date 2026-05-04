@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Diego Terrazas | Ingeniero en Desarrollo de Software</title>
+    <meta name="description" content="Portafolio de Diego Armando Terrazas Salinas. Ingeniero en Desarrollo de Software en Lerma, Estado de Mexico. Desarrollo web, movil, infraestructura de TI y soporte tecnico.">
+    <meta name="author" content="Diego Armando Terrazas Salinas">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tusitio.com/">
+
+    <meta property="og:title" content="Diego Terrazas | Ingeniero en Desarrollo de Software">
+    <meta property="og:description" content="Desarrollo sistemas que automatizan operaciones industriales. Soluciones en React Native, FastAPI, Linux y redes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tusitio.com/">
+    <meta property="og:image" content="https://tusitio.com/og-image.png">
+    <meta property="og:locale" content="es_MX">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Diego Terrazas | Ingeniero en Desarrollo de Software">
+    <meta name="twitter:description" content="Desarrollo de software y soporte tecnico desde Lerma, Estado de Mexico.">
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Diego Armando Terrazas Salinas",
+        "jobTitle": "Ingeniero en Desarrollo de Software",
+        "url": "https://tusitio.com/",
+        "email": "diego.terrazas25@outlook.es",
+        "sameAs": [
+            "https://linkedin.com/in/diego-armando-terrazas-salinas-380255408",
+            "https://github.com/D1EG0TS"
+        ],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Lerma",
+            "addressRegion": "Estado de Mexico",
+            "addressCountry": "MX"
+        },
+        "knowsAbout": ["Software Development", "React Native", "FastAPI", "Python", "Linux", "Networking"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Portafolio de Diego Terrazas",
+        "url": "https://tusitio.com/",
+        "author": {
+            "@type": "Person",
+            "name": "Diego Armando Terrazas Salinas"
+        }
+    }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased relative">
+
+    <div class="ambient-glow ambient-glow--blue" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow--emerald" aria-hidden="true"></div>
+    <div class="ambient-glow ambient-glow--teal" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 left-0 right-0 z-50" aria-label="Navegacion principal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-2" aria-label="Inicio - Diego Terrazas">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold flex-shrink-0 transition-all duration-300" aria-hidden="true">D</div>
+                <span class="text-sm sm:text-base md:text-lg font-bold text-slate-900 tracking-tight truncate max-w-[180px] sm:max-w-xs">Diego Terrazas</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-600">
+                <a href="#inicio" class="py-1">Inicio</a>
+                <a href="#sobre-mi" class="py-1">Perfil</a>
+                <a href="#proyectos" class="py-1">Proyectos</a>
+                <a href="#experiencia" class="py-1">Experiencia</a>
+                <a href="#contacto" class="px-4 lg:px-5 py-2 bg-slate-900 text-white rounded-full hover:bg-blue-600 transition-all shadow-md whitespace-nowrap hover:shadow-lg hover:-translate-y-0.5">Contacto</a>
+            </div>
+
+            <button id="menu-toggle" class="md:hidden text-slate-900 p-2 rounded-lg" aria-label="Abrir menu de navegacion" aria-expanded="false">
+                <svg id="icon-bars" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+                <svg id="icon-xmark" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="md:hidden bg-white border-t border-slate-100" aria-label="Menu movil">
+            <nav class="flex flex-col px-4 py-4 gap-2">
+                <a href="#inicio" class="mobile-link py-3 px-4 text-slate-700 rounded-lg">Inicio</a>
+                <a href="#sobre-mi" class="mobile-link py-3 px-4 text-slate-700 rounded-lg">Perfil</a>
+                <a href="#proyectos" class="mobile-link py-3 px-4 text-slate-700 rounded-lg">Proyectos</a>
+                <a href="#experiencia" class="mobile-link py-3 px-4 text-slate-700 rounded-lg">Experiencia</a>
+                <a href="#contacto" class="mobile-link py-3 px-4 mt-2 text-center bg-slate-900 text-white rounded-lg hover:bg-blue-600 transition">Contacto</a>
+            </nav>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- HERO -->
+        <section id="inicio" class="bg-white pt-32 sm:pt-36 md:pt-48 lg:pt-56 pb-16 sm:pb-24 md:pb-32 lg:pb-40 relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="grid md:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
+                    <div class="space-y-6 sm:space-y-8">
+                        <div class="reveal">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 text-[10px] sm:text-xs font-bold uppercase tracking-widest rounded-full mb-3 sm:mb-4 border border-blue-100">
+                                Ingenieria en Desarrollo de Software
+                            </span>
+                            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                                Desarrollo sistemas que <span class="gradient-text">automatizan operaciones</span> y reducen errores humanos.
+                            </h1>
+                        </div>
+
+                        <div class="space-y-3 sm:space-y-4 reveal reveal-delay-1">
+                            <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+                                Construyo aplicaciones web y mobiles para control de inventarios, gestion de activos y operaciones industriales. Tambien administro infraestructura de TI para que el codigo y el hardware funcionen juntos.
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 italic">
+                                React Native, FastAPI, Linux. De Lerma, Estado de Mexico.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 reveal reveal-delay-2">
+                            <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+                            <a href="#sobre-mi" class="btn-secondary">Sobre mi perfil</a>
+                        </div>
+
+                        <div class="flex items-center gap-2 sm:gap-3 text-xs sm:text-sm text-slate-500 reveal reveal-delay-3">
+                            <span class="relative flex h-2.5 w-2.5 sm:h-3 sm:w-3 flex-shrink-0">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-full w-full bg-emerald-500 status-dot"></span>
+                            </span>
+                            Disponible para nuevos proyectos en 2026.
+                        </div>
+                    </div>
+
+                    <div class="hidden md:block relative reveal-right reveal-delay-2">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-full opacity-10 blur-3xl" aria-hidden="true"></div>
+                        <div class="code-block" role="img" aria-label="Tecnologias de Diego Terrazas">
+                            <div class="flex gap-2 mb-4" aria-hidden="true">
+                                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                                <div class="w-3 h-3 rounded-full bg-emerald-400"></div>
+                            </div>
+                            <code class="text-xs lg:text-sm text-slate-700 leading-relaxed">
+                                <span class="text-blue-600">const</span> <span class="text-emerald-600">engineer</span> = {<br>
+                                &nbsp;&nbsp;name: <span class="text-orange-500">'Diego Terrazas'</span>,<br>
+                                &nbsp;&nbsp;role: <span class="text-orange-500">'Software & IT Support'</span>,<br>
+                                &nbsp;&nbsp;location: <span class="text-orange-500">'Lerma, MX'</span>,<br>
+                                &nbsp;&nbsp;tecnologias: [<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'JavaScript / TypeScript'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'Python'</span>, <span class="text-orange-500">'Node.js'</span><br>
+                                &nbsp;&nbsp;],<br>
+                                &nbsp;&nbsp;areas: [<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'Desarrollo Web y Movil'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'Redes y Servidores'</span><br>
+                                &nbsp;&nbsp;],<br>
+                                &nbsp;&nbsp;servicios: [<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'Mantenimiento de Equipo'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="text-orange-500">'Soporte Tecnico'</span><br>
+                                &nbsp;&nbsp;]<br>
+                                };
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MI -->
+        <section id="sobre-mi" class="pt-28 sm:pt-32 md:pt-40 pb-16 sm:pb-20 bg-slate-50 relative" aria-labelledby="about-heading">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="grid sm:grid-cols-5 gap-8 lg:gap-12 items-center mb-12 sm:mb-16">
+                    <div class="sm:col-span-2 flex justify-center reveal-left">
+                        <div class="profile-photo-wrapper">
+                            <div class="profile-photo w-52 h-52 sm:w-60 sm:h-60 lg:w-72 lg:h-72">
+                                <img
+                                    src="fotodeperfil.jpeg"
+                                    alt="Foto de perfil de Diego Armando Terrazas Salinas"
+                                    loading="lazy"
+                                    width="288"
+                                    height="288"
+                                >
+                            </div>
+                            <div class="profile-location-badge">
+                                <svg class="w-3.5 h-3.5 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                                </svg>
+                                <span class="text-xs font-bold text-slate-700">Lerma, Mexico</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sm:col-span-3 reveal">
+                        <h2 id="about-heading" class="section-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-6 sm:mb-8 uppercase tracking-tight inline-block">Sobre mi</h2>
+                        <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-4 sm:mb-6">
+                            Soy <span class="text-blue-600 font-semibold">Diego Terrazas</span>, Ingeniero en Desarrollo y Gestion de Software con base tecnica en soporte y mantenimiento de equipos. Mi enfoque esta en construir soluciones que funcionen tanto en codigo como en infraestructura.
+                        </p>
+                        <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-6 sm:mb-8">
+                            Trabajo con arquitecturas modernas como React Native, FastAPI y bases de datos vectoriales. Uso Fedora Linux como entorno principal de desarrollo y mantengo TD-TECNO, mi negocio de mantenimiento de equipo y soporte tecnico.
+                        </p>
+                        <a href="#formacion" class="link-arrow">
+                            <span>Ver formacion y certificaciones</span>
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 sm:p-8 reveal-scale">
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-6 sm:mb-8 flex items-center gap-2">
+                        <svg class="w-5 h-5 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>
+                        Tech Stack
+                    </h3>
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                        <div>
+                            <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 sm:mb-3 flex items-center gap-2">
+                                <svg class="w-4 h-4 text-blue-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path stroke-linecap="round" d="M12 18h.01"/></svg>
+                                Frontend & Mobile
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-badge">React Native</span>
+                                <span class="tech-badge">Expo</span>
+                                <span class="tech-badge">TypeScript</span>
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 sm:mb-3 flex items-center gap-2">
+                                <svg class="w-4 h-4 text-emerald-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><path stroke-linecap="round" d="M6 14h.01M10 14h.01"/><rect x="2" y="14" width="20" height="8" rx="2"/><path stroke-linecap="round" d="M6 18h.01M10 18h.01"/></svg>
+                                Backend & Datos
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-badge">FastAPI</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                                <span class="tech-badge">Pinecone (RAG)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-2 sm:mb-3 flex items-center gap-2">
+                                <svg class="w-4 h-4 text-violet-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                                Infraestructura
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="tech-badge">Fedora / Ubuntu</span>
+                                <span class="tech-badge">Redes (CCNA)</span>
+                                <span class="tech-badge">Servidores</span>
+                                <span class="tech-badge">Hardware Maint.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUE PUEDO HACER POR TU EMPRESA -->
+        <section id="valor" class="py-16 sm:py-20 bg-white relative" aria-labelledby="valor-heading">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-10 sm:mb-16 reveal">
+                    <h2 id="valor-heading" class="section-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3 sm:mb-4 inline-block">Como puedo aportar valor</h2>
+                    <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mt-6">Areas donde puedo contribuir de forma inmediata en tu equipo o proyecto.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card rounded-2xl p-6 reveal reveal-delay-1">
+                        <div class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-.001 4.992L4 21m15.348 0h-4.992m0 0v4.992M20.348 9.348V4.356m0 0h-4.992m4.992 0L16 12"/></svg>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900 mb-2">Automatizacion de procesos operativos</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">Sistemas de inventarios, gestion de activos y flujos de trabajo que eliminan tareas repetitivas manuales.</p>
+                    </div>
+
+                    <div class="card rounded-2xl p-6 reveal reveal-delay-2">
+                        <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900 mb-2">Reduccion de errores en inventarios</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">Control de entradas y salidas con escaneo, roles de usuario y registro automatizado de movimientos.</p>
+                    </div>
+
+                    <div class="card rounded-2xl p-6 reveal reveal-delay-3">
+                        <div class="w-10 h-10 bg-violet-50 text-violet-600 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.384 3.126a.5.5 0 01-.682-.182.5.5 0 01.146-.664l5.384-3.126m5.384-3.126L21.48 3.174a.5.5 0 01.682.182.5.5 0 01-.146.664l-5.384 3.126M12 3l-.384 6.746m.384 6.746L12 21m-6.616-5.17l.384-6.746m.384-6.746L12 3"/></svg>
+                        </div>
+                        <h3 class="text-sm font-bold text-slate-900 mb-2">Implementacion de sistemas internos</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">Aplicaciones a medida que conectan operaciones con tecnologia: web, mobile y redes en un solo flujo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMACION -->
+        <section id="formacion" class="pt-24 sm:pt-28 md:pt-32 pb-16 sm:pb-20 bg-slate-50 relative" aria-labelledby="educacion-heading">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-10 sm:mb-16 reveal">
+                    <div class="flex justify-center mb-6 sm:mb-8 illustration-wrapper">
+                        <svg class="w-32 h-32 sm:w-40 sm:h-40 text-blue-100" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                            <circle cx="100" cy="100" r="95" fill="currentColor" opacity="0.3"/>
+                            <polygon points="100,40 40,70 100,100 160,70" fill="#3b82f6"/>
+                            <polygon points="100,100 40,70 40,80 100,110" fill="#2563eb"/>
+                            <polygon points="100,100 160,70 160,80 100,110" fill="#1d4ed8"/>
+                            <line x1="100" y1="100" x2="100" y2="140" stroke="#3b82f6" stroke-width="2"/>
+                            <circle cx="100" cy="145" r="5" fill="#3b82f6"/>
+                            <rect x="65" y="120" width="70" height="50" rx="4" fill="#e2e8f0"/>
+                            <rect x="68" y="123" width="64" height="44" rx="2" fill="white"/>
+                            <line x1="100" y1="123" x2="100" y2="167" stroke="#cbd5e1" stroke-width="1.5"/>
+                            <line x1="78" y1="133" x2="93" y2="133" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="78" y1="140" x2="90" y2="140" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="78" y1="147" x2="93" y2="147" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="107" y1="133" x2="122" y2="133" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="107" y1="140" x2="120" y2="140" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                            <line x1="107" y1="147" x2="122" y2="147" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h2 id="educacion-heading" class="section-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mb-3 sm:mb-4 inline-block">Formacion</h2>
+                    <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mt-6">Progreso academico y certificaciones tecnicas acumuladas durante mi formacion en software e infraestructura.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-8 sm:gap-12">
+                    <div class="reveal-left">
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-6 sm:mb-8 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342"/></svg>
+                            </span>
+                            Educacion
+                        </h3>
+                        <div class="space-y-4 sm:space-y-6">
+                            <article class="edu-card relative">
+                                <div class="absolute top-4 sm:top-6 right-4 sm:right-6">
+                                    <span class="badge badge--emerald">En curso</span>
+                                </div>
+                                <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-1 pr-20">Ing. en Desarrollo y Gestion de Software</h4>
+                                <p class="text-blue-600 font-semibold text-xs sm:text-sm mb-1 sm:mb-2">Universidad Tecnologica del Valle de Toluca</p>
+                                <time class="text-slate-400 text-xs font-medium" datetime="2024-09">Septiembre 2024 -- Actual</time>
+                            </article>
+                            <article class="edu-card relative">
+                                <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-1">TSU en Tecnologias de la Informacion</h4>
+                                <p class="text-blue-600 font-semibold text-xs sm:text-sm mb-1 sm:mb-2">Software Multiplataforma -- Universidad Tecnologica del Valle de Toluca</p>
+                                <time class="text-slate-400 text-xs font-medium">Completado</time>
+                            </article>
+                            <article class="edu-card relative">
+                                <h4 class="text-base sm:text-lg font-bold text-slate-900 mb-1">Tecnico en Soporte y Mantenimiento de Equipo de Computo</h4>
+                                <p class="text-blue-600 font-semibold text-xs sm:text-sm mb-1 sm:mb-2">CONALEP Plantel Lerma</p>
+                                <time class="text-slate-400 text-xs font-medium">Completado</time>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="reveal-right">
+                        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-6 sm:mb-8 flex items-center gap-3">
+                            <span class="w-10 h-10 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.745 3.745 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
+                            </span>
+                            Certificaciones
+                        </h3>
+                        <div class="space-y-3 sm:space-y-4">
+                            <article class="cert-card">
+                                <div class="cert-icon bg-blue-100 text-blue-600" aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">Cisco CCNA</h4>
+                                    <p class="text-slate-600 text-xs sm:text-sm">Fundamentos de redes, routing y switching.</p>
+                                </div>
+                            </article>
+                            <article class="cert-card">
+                                <div class="cert-icon bg-slate-200 text-slate-700" aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">Administracion de sistemas Linux</h4>
+                                    <p class="text-slate-600 text-xs sm:text-sm">Fedora, Ubuntu y Debian. Entorno de trabajo principal.</p>
+                                </div>
+                            </article>
+                            <article class="cert-card">
+                                <div class="cert-icon bg-violet-100 text-violet-600" aria-hidden="true">
+                                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M3 5.621v16.123c0 .615.354 1.177.91 1.434m19.18-17.557a48.519 48.519 0 01-6.385.578m0 0H12"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-slate-900 mb-1 text-sm sm:text-base">TOEFL ITP -- B1</h4>
+                                    <p class="text-slate-600 text-xs sm:text-sm">Ingles tecnico con certificacion en comprension de lectura.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos" class="pt-28 sm:pt-32 md:pt-40 pb-20 sm:pb-28 bg-white relative" aria-labelledby="portfolio-heading">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+
+                <div class="text-center mb-14 sm:mb-20 reveal">
+                    <h2 id="portfolio-heading" class="section-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mb-3 sm:mb-4 inline-block">Proyectos</h2>
+                    <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mt-6">Trabajos que cubren desarrollo de software, inteligencia artificial e infraestructura de hardware y redes.</p>
+                </div>
+
+                <!-- PROYECTO PRINCIPAL: Exproof -->
+                <article class="mb-16 sm:mb-24 reveal" aria-label="Proyecto principal - Sistema de inventarios">
+                    <div class="card rounded-2xl overflow-hidden">
+                        <div class="grid lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
+
+                            <!-- Lado izquierdo: Info del proyecto -->
+                            <div class="p-8 sm:p-10 bg-gradient-to-br from-slate-900 via-slate-900 to-slate-800 text-white relative">
+                                <div class="absolute top-0 right-0 w-48 h-48 bg-blue-500/10 rounded-full blur-3xl" aria-hidden="true"></div>
+                                <div class="relative">
+                                    <div class="flex items-center gap-3 mb-5">
+                                        <span class="inline-flex items-center gap-1.5 bg-blue-500/20 text-blue-300 text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full border border-blue-500/30">
+                                            <svg class="w-2.5 h-2.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.007 5.404.433c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.433 2.082-5.006z"/></svg>
+                                            Destacado
+                                        </span>
+                                        <span class="text-slate-500 text-xs">Tecnologia Electromecanica y Exproof</span>
+                                    </div>
+
+                                    <h3 class="text-xl sm:text-2xl font-bold text-slate-100 mb-4 leading-tight">Sistema de Gestion de Activos e Inventarios Industriales</h3>
+
+                                    <p class="text-slate-400 text-sm leading-relaxed mb-3">
+                                        Plataforma que redujo errores de registro en ~80% y elimino procesos manuales mediante escaneo de SKU con camara en tiempo real. Trazabilidad completa de materiales industriales.
+                                    </p>
+                                    <p class="text-slate-500 text-xs leading-relaxed mb-6">
+                                        Sistema de roles con Sentinel-Geo para geolocalizacion de activos. Base de datos MySQL con registro historico de movimientos.
+                                    </p>
+
+                                    <div class="flex flex-wrap gap-2 mb-6" aria-label="Tecnologias usadas">
+                                        <span class="bg-slate-100/10 text-slate-300 text-xs px-3 py-1.5 rounded border border-slate-700/50">React</span>
+                                        <span class="bg-slate-100/10 text-slate-300 text-xs px-3 py-1.5 rounded border border-slate-700/50">FastAPI</span>
+                                        <span class="bg-slate-100/10 text-slate-300 text-xs px-3 py-1.5 rounded border border-slate-700/50">Python</span>
+                                        <span class="bg-slate-100/10 text-slate-300 text-xs px-3 py-1.5 rounded border border-slate-700/50">MySQL</span>
+                                        <span class="bg-slate-100/10 text-slate-300 text-xs px-3 py-1.5 rounded border border-slate-700/50">Sentinel-Geo</span>
+                                    </div>
+
+                                    <a href="#" class="inline-flex items-center gap-2 text-blue-400 text-sm font-medium hover:text-blue-300 transition">
+                                        <span>Detalles tecnicos</span>
+                                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Lado derecho: Funcionalidades -->
+                            <div class="p-8 sm:p-10 bg-white">
+                                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-6">Funcionalidades implementadas</h4>
+                                <ul class="space-y-5">
+                                    <li class="flex items-start gap-3">
+                                        <div class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h6m-6 4h6m-6 4h6m10-4h2m-2 4h2M7 5h10a2 2 0 012 2v10a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-semibold text-slate-900">Escaneo de SKU por camara</p>
+                                            <p class="text-xs text-slate-500 mt-0.5 leading-snug">Captura de productos mediante la camara del dispositivo.</p>
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-semibold text-slate-900">Sistema de roles</p>
+                                            <p class="text-xs text-slate-500 mt-0.5 leading-snug">Perfiles de administrador y usuario con permisos diferenciados.</p>
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="w-8 h-8 rounded-lg bg-violet-50 text-violet-600 flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-semibold text-slate-900">Historial automatizado</p>
+                                            <p class="text-xs text-slate-500 mt-0.5 leading-snug">Registro de cada entrada y salida sin intervencion manual.</p>
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <div class="w-8 h-8 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0 mt-0.5" aria-hidden="true">
+                                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm font-semibold text-slate-900">Validacion GPS</p>
+                                            <p class="text-xs text-slate-500 mt-0.5 leading-snug">Geolocalizacion de activos mediante Sentinel-Geo.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+                </article>
+
+                <!-- OTROS PROYECTOS -->
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-8 reveal">Otros proyectos</h3>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Lex iA -->
+                    <article class="card rounded-2xl overflow-hidden reveal reveal-delay-1">
+                        <div class="bg-gradient-to-br from-blue-50 to-slate-100 p-6 flex items-center justify-center illustration-wrapper">
+                            <svg class="w-24 h-24 sm:w-28 sm:h-28 text-blue-200" viewBox="0 0 150 150" fill="none" aria-hidden="true">
+                                <rect x="30" y="20" width="90" height="110" rx="8" fill="white" stroke="#3b82f6" stroke-width="2"/>
+                                <line x1="50" y1="45" x2="100" y2="45" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="50" y1="58" x2="90" y2="58" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="50" y1="68" x2="95" y2="68" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="50" y1="78" x2="85" y2="78" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="50" y1="88" x2="92" y2="88" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="75" cy="108" r="3" fill="#3b82f6"/>
+                                <line x1="75" y1="108" x2="75" y2="95" stroke="#3b82f6" stroke-width="2"/>
+                                <line x1="60" y1="95" x2="90" y2="95" stroke="#3b82f6" stroke-width="2"/>
+                                <polygon points="58,95 62,103 54,103" fill="#3b82f6" opacity="0.7"/>
+                                <polygon points="88,95 92,103 84,103" fill="#3b82f6" opacity="0.7"/>
+                                <rect x="85" y="25" width="30" height="20" rx="10" fill="#3b82f6" opacity="0.15"/>
+                                <circle cx="93" cy="35" r="2" fill="#3b82f6"/>
+                                <circle cx="100" cy="35" r="2" fill="#3b82f6"/>
+                                <circle cx="107" cy="35" r="2" fill="#3b82f6"/>
+                            </svg>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h4 class="text-sm sm:text-base font-bold text-slate-900 mb-2">Lex iA: Asistente Legal</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                Plataforma que usa DeepSeek AI y arquitectura RAG para procesar leyes del Diario Oficial. Busqueda vectorial con Pinecone para consultas legales.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-4" aria-label="Tecnologias usadas">
+                                <span class="bg-blue-50 text-blue-700 text-[10px] font-medium px-2 py-1 rounded">Python</span>
+                                <span class="bg-blue-50 text-blue-700 text-[10px] font-medium px-2 py-1 rounded">FastAPI</span>
+                                <span class="bg-blue-50 text-blue-700 text-[10px] font-medium px-2 py-1 rounded">Pinecone</span>
+                                <span class="bg-blue-50 text-blue-700 text-[10px] font-medium px-2 py-1 rounded">React Native</span>
+                            </div>
+                            <a href="#" class="link-arrow">
+                                <span>Detalles tecnicos</span>
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- TD-TECNO -->
+                    <article class="card rounded-2xl overflow-hidden reveal reveal-delay-2">
+                        <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-6 flex items-center justify-center illustration-wrapper">
+                            <svg class="w-24 h-24 sm:w-28 sm:h-28 text-slate-300" viewBox="0 0 150 150" fill="none" aria-hidden="true">
+                                <rect x="30" y="25" width="90" height="65" rx="6" fill="white" stroke="#64748b" stroke-width="2"/>
+                                <rect x="38" y="32" width="74" height="48" rx="3" fill="#f1f5f9"/>
+                                <line x1="45" y1="42" x2="65" y2="42" stroke="#3b82f6" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="45" y1="50" x2="80" y2="50" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="45" y1="58" x2="70" y2="58" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="45" y1="66" x2="75" y2="66" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/>
+                                <rect x="62" y="90" width="26" height="8" fill="#64748b"/>
+                                <rect x="52" y="98" width="46" height="5" rx="2" fill="#64748b"/>
+                                <g transform="translate(100, 85) rotate(-30)">
+                                    <rect x="0" y="0" width="35" height="6" rx="3" fill="#3b82f6"/>
+                                    <circle cx="3" cy="3" r="6" fill="none" stroke="#3b82f6" stroke-width="2.5"/>
+                                </g>
+                                <circle cx="25" cy="110" r="10" fill="none" stroke="#64748b" stroke-width="2"/>
+                                <circle cx="25" cy="110" r="4" fill="#64748b" opacity="0.3"/>
+                            </svg>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h4 class="text-sm sm:text-base font-bold text-slate-900 mb-2">TD-TECNO Portal</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                Sitio de servicios de soporte tecnico para mi negocio. Gestion de reparaciones y atencion a clientes para equipos de computo.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-4" aria-label="Categorias">
+                                <span class="bg-slate-100 text-slate-700 text-[10px] font-medium px-2 py-1 rounded">Hardware</span>
+                                <span class="bg-slate-100 text-slate-700 text-[10px] font-medium px-2 py-1 rounded">Soporte TI</span>
+                            </div>
+                            <a href="#" class="link-arrow">
+                                <span>Detalles tecnicos</span>
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Infraestructura de Red -->
+                    <article class="card rounded-2xl overflow-hidden reveal reveal-delay-3 sm:col-span-2 lg:col-span-1">
+                        <div class="bg-gradient-to-br from-violet-50 to-slate-100 p-6 flex items-center justify-center illustration-wrapper">
+                            <svg class="w-24 h-24 sm:w-28 sm:h-28 text-violet-200" viewBox="0 0 150 150" fill="none" aria-hidden="true">
+                                <circle cx="75" cy="75" r="12" fill="#8b5cf6" opacity="0.8"/>
+                                <circle cx="75" cy="75" r="6" fill="white"/>
+                                <circle cx="35" cy="40" r="8" fill="#8b5cf6" opacity="0.5"/>
+                                <circle cx="115" cy="40" r="8" fill="#8b5cf6" opacity="0.5"/>
+                                <circle cx="35" cy="110" r="8" fill="#8b5cf6" opacity="0.5"/>
+                                <circle cx="115" cy="110" r="8" fill="#8b5cf6" opacity="0.5"/>
+                                <line x1="75" y1="75" x2="35" y2="40" stroke="#8b5cf6" stroke-width="1.5" opacity="0.4"/>
+                                <line x1="75" y1="75" x2="115" y2="40" stroke="#8b5cf6" stroke-width="1.5" opacity="0.4"/>
+                                <line x1="75" y1="75" x2="35" y2="110" stroke="#8b5cf6" stroke-width="1.5" opacity="0.4"/>
+                                <line x1="75" y1="75" x2="115" y2="110" stroke="#8b5cf6" stroke-width="1.5" opacity="0.4"/>
+                                <line x1="35" y1="40" x2="115" y2="40" stroke="#8b5cf6" stroke-width="1" opacity="0.2"/>
+                                <line x1="35" y1="110" x2="115" y2="110" stroke="#8b5cf6" stroke-width="1" opacity="0.2"/>
+                                <rect x="60" y="25" width="30" height="12" rx="3" fill="#8b5cf6" opacity="0.6"/>
+                                <circle cx="68" cy="31" r="2" fill="white"/>
+                                <circle cx="75" cy="31" r="2" fill="white"/>
+                                <circle cx="82" cy="31" r="2" fill="white"/>
+                                <line x1="75" y1="37" x2="75" y2="63" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="3 3" opacity="0.4"/>
+                                <path d="M125 95 L125 80 L135 75 L145 80 L145 95 C145 105 135 112 135 112 C135 112 125 105 125 95Z" fill="#8b5cf6" opacity="0.4" stroke="#8b5cf6" stroke-width="1"/>
+                                <path d="M132 88 L135 92 L140 85" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="p-6 sm:p-8">
+                            <h4 class="text-sm sm:text-base font-bold text-slate-900 mb-2">Infraestructura de Red</h4>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                Configuracion y mantenimiento de redes empresariales bajo estandares CCNA. VLANs, routing y seguridad perimetral.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-4" aria-label="Categorias">
+                                <span class="bg-violet-50 text-violet-700 text-[10px] font-medium px-2 py-1 rounded">Redes</span>
+                                <span class="bg-violet-50 text-violet-700 text-[10px] font-medium px-2 py-1 rounded">CCNA</span>
+                            </div>
+                            <a href="#" class="link-arrow">
+                                <span>Detalles tecnicos</span>
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCIA -->
+        <section id="experiencia" class="pt-28 sm:pt-32 md:pt-40 pb-16 sm:pb-20 bg-slate-50 relative" aria-labelledby="experience-heading">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-8 sm:mb-12 gap-4 reveal">
+                    <div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="illustration-wrapper">
+                                <svg class="w-12 h-12 sm:w-14 sm:h-14 text-blue-100 flex-shrink-0" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+                                    <rect x="5" y="5" width="50" height="50" rx="12" fill="currentColor"/>
+                                    <polyline points="12,42 22,32 30,36 42,20" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <circle cx="42" cy="20" r="3" fill="#3b82f6"/>
+                                    <circle cx="12" cy="42" r="2" fill="#3b82f6" opacity="0.5"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h2 id="experience-heading" class="section-heading text-2xl sm:text-3xl font-extrabold text-slate-900 uppercase tracking-tight inline-block">Experiencia</h2>
+                                <p class="text-sm sm:text-base text-slate-600 mt-1">Trayectoria en desarrollo de software e infraestructura de TI.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block">
+                        <time class="text-xs font-bold text-slate-400 uppercase tracking-widest" datetime="2026-05">Mayo 2026</time>
+                    </div>
+                </div>
+
+                <div class="space-y-10 sm:space-y-12">
+                    <div class="timeline-item reveal" style="border-left-color: var(--blue-500);">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-bold text-slate-900">Becario de TI / Desarrollador</h3>
+                                <p class="text-blue-600 font-semibold text-sm sm:text-base">Tecnologia Electromecanica y Exproof S.A. de C.V.</p>
+                            </div>
+                            <div class="mt-1 sm:mt-0">
+                                <time class="badge badge--blue whitespace-nowrap" datetime="2024-03">Marzo 2024 -- Presente</time>
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+                            <div>
+                                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-3 sm:mb-4">
+                                    Desarrollo de herramientas para el area de almacen y mantenimiento de la continuidad operativa de la empresa.
+                                </p>
+                                <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wider mb-2 sm:mb-3">Actividades:</h4>
+                                <ul class="space-y-1.5 sm:space-y-2">
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Sistema de gestion de activos e inventarios con roles y escaneo por camara.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Infraestructura de red y soporte tecnico preventivo a nivel hardware.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Digitalizacion de procesos de inventario.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="glass-card p-4 sm:p-6 self-start">
+                                <h4 class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 sm:mb-4">Tecnologias Aplicadas</h4>
+                                <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="tech-badge">MySQL</span>
+                                    <span class="tech-badge">React</span>
+                                    <span class="tech-badge">FastAPI</span>
+                                    <span class="tech-badge">Soporte TI</span>
+                                    <span class="tech-badge">Redes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal reveal-delay-2" style="border-left-color: var(--slate-300);">
+                        <div class="timeline-dot" style="background: var(--slate-300);" aria-hidden="true"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-3 sm:mb-4">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-bold text-slate-900">TD-TECNO -- Negocio propio</h3>
+                                <p class="text-blue-600 font-semibold text-sm sm:text-base">Mantenimiento y Soporte Tecnico</p>
+                            </div>
+                            <div class="mt-1 sm:mt-0">
+                                <time class="badge badge--slate whitespace-nowrap" datetime="2024">2024 -- Presente</time>
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6 sm:gap-8">
+                            <div>
+                                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-3 sm:mb-4">
+                                    Servicio de mantenimiento de equipo de computo, diagnostico de fallas y soporte tecnico para clientes en Lerma y alrededores.
+                                </p>
+                                <h4 class="text-xs sm:text-sm font-bold text-slate-900 uppercase tracking-wider mb-2 sm:mb-3">Actividades:</h4>
+                                <ul class="space-y-1.5 sm:space-y-2">
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Mantenimiento preventivo y correctivo de hardware.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Instalacion y configuracion de sistemas operativos.</span>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                                        <svg class="w-3.5 h-3.5 text-blue-500 mt-0.5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M4.5 5.653c0-1.426 1.529-2.33 2.779-1.643l11.54 6.348c1.295.712 1.295 2.573 0 3.285L7.28 19.991c-1.25.687-2.779-.217-2.779-1.643V5.653z" clip-rule="evenodd"/></svg>
+                                        <span>Asesoria en compra de equipo y soluciones de red.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="glass-card p-4 sm:p-6 self-start">
+                                <h4 class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest mb-3 sm:mb-4">Areas</h4>
+                                <div class="flex flex-wrap gap-1.5 sm:gap-2">
+                                    <span class="tech-badge">Hardware</span>
+                                    <span class="tech-badge">Windows / Linux</span>
+                                    <span class="tech-badge">Diagnostico</span>
+                                    <span class="tech-badge">Redes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-banner reveal-scale mt-12 sm:mt-20">
+                    <h3 class="text-white text-lg sm:text-xl font-bold mb-2">Buscas un ingeniero de software?</h3>
+                    <p class="text-slate-400 text-sm sm:text-base mb-4 sm:mb-6">Abierto a oportunidades en desarrollo y administracion de sistemas.</p>
+                    <a href="#contacto" class="btn-primary">Contactar</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="pt-28 sm:pt-32 md:pt-40 pb-16 sm:pb-20 bg-white border-t border-slate-200 relative" aria-labelledby="contacto-heading">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="grid md:grid-cols-2 gap-10 sm:gap-16 mb-12 sm:mb-16">
+                <div class="reveal-left">
+                    <div class="flex justify-center sm:justify-start mb-6 illustration-wrapper">
+                        <svg class="w-20 h-20 sm:w-24 sm:h-24 text-blue-100" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+                            <circle cx="50" cy="50" r="45" fill="currentColor" opacity="0.3"/>
+                            <rect x="20" y="30" width="60" height="40" rx="4" fill="white" stroke="#3b82f6" stroke-width="2"/>
+                            <polyline points="20,30 50,52 80,30" stroke="#3b82f6" stroke-width="2" fill="none"/>
+                            <circle cx="75" cy="28" r="8" fill="#3b82f6"/>
+                            <text x="75" y="32" text-anchor="middle" fill="white" font-size="12" font-weight="bold">1</text>
+                        </svg>
+                    </div>
+                    <h2 id="contacto-heading" class="section-heading text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 sm:mb-6 uppercase tracking-tight inline-block">Contacto</h2>
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-6 sm:mb-8">
+                        Estoy disponible para proyectos de desarrollo, colaboraciones o consultoria tecnica de TI. Si tienes un proyecto o problema tecnico, escribeme.
+                    </p>
+                    <div class="space-y-2 sm:space-y-3">
+                        <a href="mailto:diego.terrazas25@outlook.es" class="contact-link">
+                            <div class="icon-wrapper bg-blue-50 text-blue-600" aria-hidden="true">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                            </div>
+                            <span class="font-medium text-sm sm:text-base break-all">diego.terrazas25@outlook.es</span>
+                        </a>
+                        <a href="https://wa.me/525531225995" target="_blank" rel="noopener noreferrer" class="contact-link">
+                            <div class="icon-wrapper bg-emerald-50 text-emerald-600" aria-hidden="true">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M13.18 2.25C7.38 2.25 2.65 6.85 2.65 12.52c0 1.8.47 3.56 1.36 5.12L2.5 21.1l3.56-.94c1.5.82 3.2 1.25 4.93 1.25h.02c5.8 0 10.53-4.6 10.53-10.27 0-2.74-1.09-5.31-3.07-7.25a10.63 10.63 0 00-7.29-2.89zm0 18.63h-.01c-1.54 0-3.05-.41-4.37-1.2l-.31-.18-2.18.57.58-2.12-.2-.32a8.56 8.56 0 01-1.32-4.57c0-4.71 3.94-8.54 8.78-8.54 2.36 0 4.58.9 6.25 2.53 1.67 1.64 2.59 3.81 2.59 6.13-.01 4.71-3.95 8.54-8.78 8.54l-.11.14zm4.79-6.38c-.26-.13-1.55-.76-1.79-.85-.24-.09-.41-.13-.59.13-.17.26-.68.85-.83 1.02-.15.17-.31.19-.57.06-.26-.13-1.11-.41-2.11-1.3-.78-.7-1.31-1.56-1.46-1.82-.15-.26-.02-.4.12-.53.12-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.06-.13-.59-1.42-.81-1.94-.21-.51-.43-.44-.59-.45h-.51c-.17 0-.45.06-.69.33-.24.26-.92.9-.92 2.19 0 1.3.95 2.55 1.08 2.72.13.17 1.86 2.83 4.5 3.97.63.27 1.12.43 1.5.56.63.2 1.2.17 1.66.11.51-.07 1.55-.63 1.77-1.24.22-.61.22-1.13.15-1.24-.06-.11-.24-.17-.5-.3z"/></svg>
+                            </div>
+                            <span class="font-medium text-sm sm:text-base">55 3122 5995</span>
+                        </a>
+                        <div class="contact-link">
+                            <div class="icon-wrapper bg-blue-50 text-blue-600" aria-hidden="true">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                            </div>
+                            <span class="font-medium text-sm sm:text-base">Lerma, Estado de Mexico</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-right">
+                    <div class="glass-card p-6 sm:p-8">
+                        <h3 class="text-xs sm:text-sm font-bold text-slate-400 uppercase tracking-widest mb-4 sm:mb-6 text-center md:text-left">Redes</h3>
+                        <div class="grid grid-cols-1 gap-3 sm:gap-4">
+                            <a href="https://linkedin.com/in/diego-armando-terrazas-salinas-380255408" target="_blank" rel="noopener noreferrer" class="social-card">
+                                <div class="flex items-center gap-2 sm:gap-3">
+                                    <svg class="w-5 h-5 text-blue-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                                    <span class="font-bold text-slate-800 text-sm sm:text-base">LinkedIn</span>
+                                </div>
+                                <svg class="w-4 h-4 text-slate-300 social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+
+                            <a href="https://github.com/D1EG0TS" target="_blank" rel="noopener noreferrer" class="social-card">
+                                <div class="flex items-center gap-2 sm:gap-3">
+                                    <svg class="w-5 h-5 text-slate-900" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 2.298-.368 1.285-.048 2.674.473 2.674.473 1.178-.328 2.432-.388 3.61-.388 1.188 0 2.442.06 3.62.388 1.285.048 2.28.37 2.28.37.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                                    <span class="font-bold text-slate-800 text-sm sm:text-base">GitHub</span>
+                                </div>
+                                <svg class="w-4 h-4 text-slate-300 social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+
+                            <a href="https://wa.me/525531225995" target="_blank" rel="noopener noreferrer" class="social-card">
+                                <div class="flex items-center gap-2 sm:gap-3">
+                                    <svg class="w-5 h-5 text-emerald-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.18 2.25C7.38 2.25 2.65 6.85 2.65 12.52c0 1.8.47 3.56 1.36 5.12L2.5 21.1l3.56-.94c1.5.82 3.2 1.25 4.93 1.25h.02c5.8 0 10.53-4.6 10.53-10.27 0-2.74-1.09-5.31-3.07-7.25a10.63 10.63 0 00-7.29-2.89zm0 18.63h-.01c-1.54 0-3.05-.41-4.37-1.2l-.31-.18-2.18.57.58-2.12-.2-.32a8.56 8.56 0 01-1.32-4.57c0-4.71 3.94-8.54 8.78-8.54 2.36 0 4.58.9 6.25 2.53 1.67 1.64 2.59 3.81 2.59 6.13-.01 4.71-3.95 8.54-8.78 8.54l-.11.14zm4.79-6.38c-.26-.13-1.55-.76-1.79-.85-.24-.09-.41-.13-.59.13-.17.26-.68.85-.83 1.02-.15.17-.31.19-.57.06-.26-.13-1.11-.41-2.11-1.3-.78-.7-1.31-1.56-1.46-1.82-.15-.26-.02-.4.12-.53.12-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.06-.13-.59-1.42-.81-1.94-.21-.51-.43-.44-.59-.45h-.51c-.17 0-.45.06-.69.33-.24.26-.92.9-.92 2.19 0 1.3.95 2.55 1.08 2.72.13.17 1.86 2.83 4.5 3.97.63.27 1.12.43 1.5.56.63.2 1.2.17 1.66.11.51-.07 1.55-.63 1.77-1.24.22-.61.22-1.13.15-1.24-.06-.11-.24-.17-.5-.3z"/></svg>
+                                    <span class="font-bold text-slate-800 text-sm sm:text-base">WhatsApp</span>
+                                </div>
+                                <svg class="w-4 h-4 text-slate-300 social-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 sm:pt-8 border-t border-slate-100 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 text-center reveal">
+                <p class="text-xs sm:text-sm text-slate-400">
+                    &copy; 2026 <strong>Diego Terrazas</strong>. Construido con Tailwind CSS y desplegado en GitHub Pages.
+                </p>
+                <nav class="flex flex-wrap justify-center gap-4 sm:gap-6 text-[10px] sm:text-xs font-bold text-slate-400 uppercase tracking-widest" aria-label="Navegacion del footer">
+                    <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                    <a href="#proyectos" class="hover:text-blue-600 transition">Proyectos</a>
+                    <a href="#formacion" class="hover:text-blue-600 transition">Formacion</a>
+                    <a href="#sobre-mi" class="hover:text-blue-600 transition">Perfil</a>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Mobile menu
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconBars = document.getElementById('icon-bars');
+        const iconXmark = document.getElementById('icon-xmark');
+
+        if (menuToggle && mobileMenu) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = mobileMenu.classList.toggle('open');
+                menuToggle.setAttribute('aria-expanded', isOpen);
+                iconBars.classList.toggle('hidden');
+                iconXmark.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.remove('open');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    iconBars.classList.remove('hidden');
+                    iconXmark.classList.add('hidden');
+                });
+            });
+        }
+
+        // Scroll effects
+        const scrollProgress = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (scrollTop / docHeight) * 100;
+            if (scrollProgress) scrollProgress.style.width = progress + '%';
+
+            const nav = document.querySelector('nav');
+            if (nav) {
+                nav.classList.toggle('scrolled', scrollTop > 50);
+            }
+
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a:not(.rounded-full):not(.mobile-link)');
+            let current = '';
+            sections.forEach(section => {
+                if (scrollTop >= section.offsetTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+            });
+        }, { passive: true });
+
+        // Scroll reveal
+        function initScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) entry.target.classList.add('revealed');
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+            document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initScrollAnimations();
+        });
+        window.addEventListener('load', () => setTimeout(initScrollAnimations, 500));
+    </script>
+
+</body>
+</html>
